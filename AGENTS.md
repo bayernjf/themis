@@ -24,13 +24,6 @@
 npm run typecheck && npm test && npm run build
 ```
 
-## 提交
-
-- 英文原子提交：`<type>(<scope>): <subject>`。
-- 推送前确认目标仓库、分支和可见性；禁止把密钥或内部数据带入公开历史。
-- 提交作者必须是用户本人，禁止 AI co-author trailer。
-- 未授权不得 commit。
-
 ## 全局文档与 Git 规范
 
 - Git 分支、提交、PR：优先读本地 `../bayjf/docs/GIT-CONVENTION.md`；远程/CI 兜底读 [GitHub](https://github.com/bayernjf/bayjf/blob/dev/docs/GIT-CONVENTION.md)。
